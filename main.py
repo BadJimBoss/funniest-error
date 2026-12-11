@@ -4,6 +4,7 @@ Write the one-sentence error message to /output/entry.txt. The
 message is 19 words, within the 25-word limit, with a realistic
 error code for an everyday human problem.
 Revised after a local run confirmed entry.txt matches the line exactly.
+Second revision in the repository session, same line, for the transcript gate.
 """
 
 import os
